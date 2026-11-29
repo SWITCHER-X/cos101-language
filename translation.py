@@ -52,15 +52,15 @@ igbo = {
 }
 
 margi = {
-    "apple": "apul",
+    "apple": "áfùl",
     "book": "kakadu",
     "water": "ʼimi",
-    "house": "lu",
-    "school": "sukul",
+    "house": "gida",
+    "school": "makaranta",
     "friend": "mwal",
     "food": "abinci",
     "dog": "hya",
-    "cat": "pusi",
+    "cat": "kyanwa",
     "tree": "wu",
     "sun": "bəci",
     "moon": "wata",

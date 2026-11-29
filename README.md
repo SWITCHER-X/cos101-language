@@ -12,7 +12,8 @@
 
 The program stores 20 English words and their translations in four Nigerian
 languages: Yoruba, Igbo, Margi and Ibibio. It asks for a language, then prints
-all 20 translations. An invalid choice prints an error message.
+all 20 translations. An invalid choice prints an error message. Where a Margi
+word could not be confirmed, the Hausa word is used.
 
 ```bash
 python3 translation.py
