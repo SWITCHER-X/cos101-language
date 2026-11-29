@@ -1,6 +1,5 @@
 # Python Assignments
 
-- **Git ID:** SWITCHER-X
 - **Matric number:** BHU/26/04/09/0120
 
 ## 1. Translation assignment — `translation.py`
