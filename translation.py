@@ -1,4 +1,4 @@
-words = [
+english_words = [
     "apple", "book", "water", "house", "school",
     "friend", "food", "dog", "cat", "tree",
     "sun", "moon", "fire", "road", "child",
@@ -51,11 +51,11 @@ igbo = {
     "day": "ụbọchị",
 }
 
-margi = {
-    "apple": "áfùl",
+marghi = {
+    "apple": "tuffa",
     "book": "kakadu",
     "water": "ʼimi",
-    "house": "gida",
+    "house": "pato",
     "school": "makaranta",
     "friend": "mwal",
     "food": "abinci",
@@ -100,15 +100,15 @@ ibibio = {
 languages = {
     "yoruba": yoruba,
     "igbo": igbo,
-    "margi": margi,
+    "marghi": marghi,
     "ibibio": ibibio,
 }
 
-print("Languages: Yoruba, Igbo, Margi, Ibibio")
-choice = input("Select a language: ").strip().lower()
+print("Languages: Yoruba, Igbo, Marghi, Ibibio")
+language = input("Select a language: ").strip().lower()
 
-if choice not in languages:
-    print("Invalid choice. Choose Yoruba, Igbo, Margi or Ibibio.")
+if language not in languages:
+    print("Invalid language. Choose Yoruba, Igbo, Marghi or Ibibio.")
 else:
-    for word in words:
-        print(f"{word} -> {languages[choice][word]}")
+    for word in english_words:
+        print(word, "->", languages[language][word])
