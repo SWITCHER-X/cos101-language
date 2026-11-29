@@ -1,4 +1,4 @@
-# COS 101 Python Assignments
+# COS 101 Python assignments
 
 ## Group members
 
@@ -12,10 +12,9 @@
 
 `translation.py` translates 20 common English words into Yoruba, Igbo,
 Marghi and Ibibio. Marghi is spoken in Adamawa State, Nigeria. Run the file,
-type the language you want, and it prints the words.
+enter a language, and it prints the words.
 
-A few Marghi words were not in the dictionaries I found, so I used the Hausa
-word for those.
+A few of the Marghi translations are Hausa words instead.
 
 ```bash
 python3 translation.py
