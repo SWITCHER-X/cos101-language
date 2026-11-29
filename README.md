@@ -1,6 +1,6 @@
 # COS 101 Python Assignments
 
-## Group Members
+## Group members
 
 - Awopeju Temitope Sunkanmi - BHU/26/04/10/0029
 - Medugu Ayuba Charles - BHU/26/04/09/0120
@@ -11,16 +11,15 @@
 ## 1. Translation
 
 `translation.py` translates 20 common English words into Yoruba, Igbo,
-Marghi and Ibibio. Marghi is spoken in Adamawa State. Run the file, type the
-language you want, and it prints the words.
+Marghi and Ibibio. Marghi is spoken in Adamawa State, Nigeria. Run the file,
+type the language you want, and it prints the words.
 
-Some Marghi words were hard to find, so those use the Hausa word instead.
+A few Marghi words were not in the dictionaries I found, so I used the Hausa
+word for those.
 
 ```bash
 python3 translation.py
 ```
-
-Example:
 
 ```text
 Languages: Yoruba, Igbo, Marghi, Ibibio
@@ -33,17 +32,15 @@ school -> ụlọ akwụkwọ
 ...
 ```
 
-If the language is not on the list, the program prints a short error message.
+Type anything else and it prints an error message.
 
-## 2. Group Work
+## 2. Group work
 
 `stats.py` has three functions:
 
 - `get_sum(numbers)` adds up the numbers.
 - `get_average(numbers)` divides the sum by the number of items.
 - `get_median_and_mode(numbers)` returns the middle value and the most common value.
-
-Example:
 
 ```python
 from stats import get_sum, get_average, get_median_and_mode

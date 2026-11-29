@@ -108,7 +108,7 @@ print("Languages: Yoruba, Igbo, Marghi, Ibibio")
 language = input("Select a language: ").strip().lower()
 
 if language not in languages:
-    print("Invalid language. Choose Yoruba, Igbo, Marghi or Ibibio.")
+    print("That language is not on the list. Choose Yoruba, Igbo, Marghi or Ibibio.")
 else:
     for word in english_words:
         print(word, "->", languages[language][word])
